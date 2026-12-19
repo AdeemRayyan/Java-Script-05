@@ -1,36 +1,4 @@
-let groceries = ["Milk", "Cookies", "Rusk", "Bread", "Crrosiants"]
-alert("Products :\n" + groceries)
-let allItems = []
-let userInput = prompt("Select What you want to do\nAdd")
-
-if (userInput === "add") {
-    let selectitem1 = prompt("Enter item name")
-    let selectitem2 = prompt("Enter item name")
-    let selectitem3 = prompt("Enter item name")
-    let selectitem4 = prompt("Enter item name")
-    allItems.push(selectitem1)
-    allItems.push(selectitem2)
-    allItems.push(selectitem3)
-    allItems.push(selectitem4)
-    alert(allItems)
-}
-
-let userInput2 = prompt("Select What you want to do\nRemove")
-
-if (userInput2 === "remove") {
-    let itemToRemove = +prompt("Enter item index You want to remove");
-    allItems.splice(itemToRemove, 1)
-    alert(allItems)
-}
-
-else if (userInput2 == "") {
-    alert("Thanks For Shopping")
-}
-
-else {
-    alert('Something went wrong')
-}
-
+                                  //Arrays
 
 //Q1. Declare an empty array using JS literal notation to store student names in the future.
 
