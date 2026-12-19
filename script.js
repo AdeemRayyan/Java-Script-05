@@ -171,8 +171,47 @@ queue.push("Sarim")
 document.write(queue + "<br>") 
 
 queue.shift()
-
 document.write(queue + "<br>") 
+queue.shift()
+document.write(queue + "<br>") 
+queue.shift()
+document.write(queue + "<br>") 
+
+//Q14.
+
+var values = []
+values.push("Keyboard")
+values.push("Mouse")
+values.push( "Printer")
+values.push("Monitor")
+
+document.write(values + "<br>")
+
+values.pop()
+document.write(values + "<br>")
+values.pop()
+document.write(values + "<br>")
+values.pop()
+document.write(values + "<br>")
+values.pop()
+document.write(values + "<br>")
+
+//Q15. Write a program to store phone manufacturers (Apple, Samsung, Motorola, Nokia, Sony & Haier) in an array.
+//Display the following dropdown/select menu in your browser using document.write() method.
+
+var PhoneMaufacturers = ["Apple", "Samsung", "Motorola", "Nokia", "Sony", "Haier"]
+
+document.write("<select>")
+document.write("<option>"+ PhoneMaufacturers[0] +"</option>")
+document.write("<option>"+ PhoneMaufacturers[1] +"</option>")
+document.write("<option>"+ PhoneMaufacturers[2] +"</option>")
+document.write("<option>"+ PhoneMaufacturers[3] +"</option>")
+document.write("<option>"+ PhoneMaufacturers[4] +"</option>")
+document.write("<option>"+ PhoneMaufacturers[5] +"</option>")
+document.write("</select>")
+
+
+
 
                 //Chapter 17-20
 
